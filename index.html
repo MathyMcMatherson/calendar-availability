@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dan's Availability</title>
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f7fa;
+            color: #1a1a2e;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            padding: 48px 16px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 860px;
+        }
+
+        header {
+            margin-bottom: 28px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+            color: #0f172a;
+        }
+
+        .info {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 18px 22px;
+            margin-bottom: 24px;
+            line-height: 1.65;
+            color: #334155;
+            font-size: 0.97rem;
+        }
+
+        .info p + p {
+            margin-top: 10px;
+        }
+
+        .info a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .info a:hover {
+            text-decoration: underline;
+        }
+
+        .calendar-wrapper {
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        iframe {
+            display: block;
+            width: 100%;
+            height: 640px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dan's Availability</h1>
+        </header>
+        <div class="info">
+            <p>Hi there! This is a quick look at my calendar to see when I'm available. I live in Tucson and can schedule up to 6pm my time (which is 8pm Nebraska time).</p>
+            <p>When you see some spots that look available, please email me at <a href="mailto:danielschneider@unomaha.edu">danielschneider@unomaha.edu</a> and we'll schedule things through there!</p>
+        </div>
+        <div class="calendar-wrapper">
+            <iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FPhoenix&showPrint=0&mode=WEEK&showTabs=0&title=Dan%20Availability&src=ZGFuQGNvZGUub3Jn&color=%23039be5" scrolling="no"></iframe>
+        </div>
+    </div>
+</body>
+</html>
